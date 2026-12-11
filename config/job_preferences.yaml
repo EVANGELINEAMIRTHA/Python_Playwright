@@ -1,0 +1,13 @@
+# Populate preferences yourself; empty lists and null thresholds disable that filter.
+title_include: []
+title_exclude: []
+target_roles: []
+max_required_experience_years: null
+preferred_locations: []
+preferred_work_modes: []
+employment_types: []
+max_posting_age_days: null
+# Vacancy verification is mandatory even when this legacy setting is false.
+require_open_vacancy: true
+require_verified_employer: true
+require_verified_url: true
